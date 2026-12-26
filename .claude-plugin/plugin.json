@@ -1,0 +1,6 @@
+{
+  "name": "scaleroom-ad-check",
+  "description": "Checks an ad against platform rules before it runs: picture, on-screen text, spoken words, sounds, copy and landing page.",
+  "author": { "name": "Mukul" },
+  "license": "MIT"
+}

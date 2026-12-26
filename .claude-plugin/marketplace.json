@@ -1,0 +1,12 @@
+{
+  "name": "scaleroom-ad-check",
+  "owner": { "name": "Mukul" },
+  "description": "One free skill that checks ads against platform rules.",
+  "plugins": [
+    {
+      "name": "scaleroom-ad-check",
+      "source": "./",
+      "description": "Checks an ad against platform rules before it runs: picture, on-screen text, spoken words, sounds, copy and landing page."
+    }
+  ]
+}

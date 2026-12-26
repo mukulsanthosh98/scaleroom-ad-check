@@ -1,0 +1,7 @@
+{
+  "version": "1.0.0",
+  "repo": "mukulsanthosh98/scaleroom-ad-check",
+  "branch": "main",
+  "rules_path": "skills/scaleroom-ad-check/references/rules.md",
+  "speech_branch": "speech-model"
+}

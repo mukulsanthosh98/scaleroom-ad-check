@@ -14,9 +14,9 @@ It covers Meta ads, Instagram and Facebook posts, Google Ads, YouTube, TikTok, L
 
 ## Example
 
-Lumen is a made-up candle brand, and this 14 second test ad breaks rules on purpose. This is what the skill sees: the moments where the screen changes, with the time above each.
+Lumen is a made-up candle brand, and this 14 second test ad breaks rules on purpose. These are four moments from it, with what the skill caught at each.
 
-<img src="examples/lumen_bad_ad.jpg" width="640" alt="Eight moments from a candle ad, from 0:00 to 0:13">
+<img src="examples/lumen_bad_ad.jpg" alt="Four moments from a candle ad, each with the time and the problem found">
 
 | Where | What it found | Why | Safer |
 |---|---|---|---|

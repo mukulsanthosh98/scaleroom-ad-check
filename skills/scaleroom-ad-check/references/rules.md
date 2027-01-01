@@ -1,6 +1,6 @@
 # Ad rules by platform
 
-Last verified: 2026-12-27
+Last verified: 2027-01-01
 
 Read from the platforms' own policy pages on the date above, unless a line says otherwise. These are short summaries for spotting problems, not the full policies. Text in "quotes" is the platform's own wording. If a platform's page says something different today, the page wins.
 
@@ -56,7 +56,9 @@ Review covers the images, video, text, targeting and the landing page.
 ## 3. Instagram and Facebook posts
 
 - The Community Standards apply to every post, paid or not, including the rules on selling drugs, nicotine, alcohol, weapons and gambling.
-- **AI label (from 2 Dec 2026, read in news reports, not on Meta's own page).** Realistic AI images, video and audio that could pass as real need the AI label. Without it the post is not recommended to new people, and accounts that keep doing it lose recommendations. Cartoons, clearly stylised art and small AI edits are exempt.
+- **AI label (Meta's page updated 2 Dec 2026).** A post with a photorealistic AI image or video, realistic AI audio, or a real photo changed with AI to show something that did not happen needs Meta's AI label. Add it yourself before posting; do not count on Meta adding it. Without it the post is not recommended to new people, and accounts that keep doing it lose recommendations for all their posts. Cartoons, animation, clearly stylised art and small edits (blur, colour, filters) are exempt.
+- **AI people on an account.** A Facebook Page or Instagram account that regularly features an AI-generated person needs the "AI-generated Page" or "AI-generated profile" label, or it is not recommended.
+- **AI in ads.** Meta may reject an ad whose realistic AI picture, video or sound could badly mislead people on a matter of public importance. Example: a Lumen candle ad dressed up as a news clip with an AI anchor fails.
 - Paid or gifted content needs the paid partnership label.
 
 ## 4. Google Ads
@@ -125,6 +127,7 @@ Other countries have their own rules. Name the country if the ad runs outside th
 
 - Meta: https://transparency.meta.com/policies/ad-standards/
 - Meta health: https://transparency.meta.com/policies/ad-standards/restricted-goods-services/health-wellness
+- Meta AI labels: https://transparency.meta.com/enforcement/taking-action/transparency-for-ai-generated-media
 - Meta personal attributes: https://transparency.meta.com/policies/ad-standards/objectionable-content/privacy-violations-personal-attributes/
 - Google Ads: https://support.google.com/adspolicy/answer/6008942
 - Google health: https://support.google.com/adspolicy/answer/176031
@@ -145,3 +148,4 @@ Other countries have their own rules. Name the country if the ad runs outside th
 
 - 2026-12-26: first version.
 - 2026-12-27: Meta cure list made exact. Pinterest health, exaggerated claims and recurring billing added.
+- 2027-01-01: re-verified all pages. Meta AI label rule now read on Meta's own page: photos edited with AI and accounts that regularly feature an AI person added, AI ads that could badly mislead added. No other changes.
